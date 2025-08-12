@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Lengkap</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #f9f9f9;
+  }
+  .card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 100%;
+  }
+  h2 {
+    text-align: center;
+  }
+  label {
+    font-weight: bold;
+    display: block;
+    margin: 10px 0 5px;
+  }
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  .buttons {
+    display: flex;
+    gap: 10px;
+  }
+  button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #ddd;
+    cursor: pointer;
+  }
+  video {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Membuat form (tugas 3)</h2>
+  <form>
+    <!-- Hidden -->
+    <input type="hidden" name="id_user" value="12345">
+
+    <!-- Nama -->
+    <label style="color:blue;">Nama:</label>
+    <input type="text" name="nama" >
+
+    <!-- Alamat -->
+    <label style="color:gold;">Alamat:</label>
+    <textarea name="alamat" placeholder=""></textarea>
+
+    <!-- No. Telepon -->
+    <label style="color:green;">No. telepon:</label>
+    <input type="text" name="telp" 
+
+    <!-- Password -->
+    <label>Password:</label>
+    <input type="password" name="password" >
+
+    <!-- Checkbox -->
+    <label><input type="checkbox" name="setuju"> Centang disini</label>
+
+    <!-- Upload Gambar -->
+    <label>Upload Foto:</label>
+    <input type="file" name="foto" accept="image/*">
+
+    <!-- Select -->
+    <label>Pilih jurusan:</label>
+    <select name="jurusan">
+      <option value="">-- Pilih --</option>
+      <option value="rpl">rekayasa perangkaylunak</option>
+      <option value="tkj">teknjk komputer</option>
+      <option value="pemasaran">pemasaran</option>
+    </select>
+
+    <!-- Pesan tambahan -->
+    <label>Pesan tambahan:</label>
+    <textarea name="pesan" placeholder="Tulis pesan..."></textarea>
+
+    <!-- Tombol -->
+    <div class="buttons">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+
+    <!-- Video -->
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+
+  </form>
+</div>
+
+</body>
+</html>
